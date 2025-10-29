@@ -1,0 +1,677 @@
+[
+  {
+    "id": 1,
+    "input": "I'm sure this is the final version",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If 'final' means we'll definitely find bugs in production",
+    "expected_sarcasm": "Final version number 47, you mean",
+    "generated_normal": "Let's verify and get signoff before releasing",
+    "expected_normal": "We should conduct thorough quality assurance before calling it final"
+  },
+  {
+    "id": 2,
+    "input": "Our hiring process is rigorous",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which ensures we find the best talent",
+    "expected_sarcasm": "And surprisingly efficient given the competition for talent",
+    "generated_normal": "We should balance thoroughness with reasonable timeline",
+    "expected_normal": "We should balance thoroughness with reasonable timeline"
+  },
+  {
+    "id": 3,
+    "input": "No bugs were found in testing",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "None that we know of — I'm sure the real showstoppers will appear at launch",
+    "expected_sarcasm": "Fantastic, they'll definitely emerge in production like clockwork",
+    "generated_normal": "That's great. Let's plan for ongoing bug monitoring and quick resolution",
+    "expected_normal": "That's positive news. However, we should continue monitoring during deployment"
+  },
+  {
+    "id": 4,
+    "input": "Our search is fast and accurate",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which took [engineering team] several months to achieve [of effort]",
+    "expected_sarcasm": "Which required tuning search algorithms",
+    "generated_normal": "Search should return relevant results quickly",
+    "expected_normal": "Search should return relevant results quickly"
+  },
+  {
+    "id": 5,
+    "input": "We profile performance regularly",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which informs ongoing optimization efforts",
+    "expected_sarcasm": "So we optimize what actually matters",
+    "generated_normal": "Performance profiling should be part of regular maintenance",
+    "expected_normal": "Performance profiling identifies actual bottlenecks"
+  },
+  {
+    "id": 6,
+    "input": "We maintain comprehensive audit logs",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Apparently we don't, since nothing exists",
+    "expected_sarcasm": "Apparently we don't, since nothing is logged",
+    "generated_normal": "Audit trails provide accountability for security events",
+    "expected_normal": "Critical operations should be audit logged"
+  },
+  {
+    "id": 7,
+    "input": "We have complete test coverage",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which we verify with actual testing",
+    "expected_sarcasm": "On paper anyway. The field will tell us what we missed",
+    "generated_normal": "Test coverage should be comprehensive and regularly maintained",
+    "expected_normal": "That's excellent practice. Let's continue improving our testing standards"
+  },
+  {
+    "id": 8,
+    "input": "We encrypt data in transit",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Using HTTPS, which is the standard",
+    "expected_sarcasm": "With HTTPS and strong cipher suites",
+    "generated_normal": "Data should be encrypted using secure protocols",
+    "expected_normal": "Data should be encrypted in transit using HTTPS"
+  },
+  {
+    "id": 9,
+    "input": "We follow GitOps principles",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which means our deployments are automated",
+    "expected_sarcasm": "With Git as the source of truth",
+    "generated_normal": "GitOps provides [blame-free] deployment changes [verified by automated tests and infrastructure][1]\n[1] https://www.weinst",
+    "expected_normal": "GitOps provides declarative deployment"
+  },
+  {
+    "id": 10,
+    "input": "The backup system is completely redundant",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Redundant if you define 'completely' as 'we have nothing')",
+    "expected_sarcasm": "Right up until the moment we actually need it",
+    "generated_normal": "We should verify that backups can be restored",
+    "expected_normal": "We should regularly test backup and recovery procedures to ensure reliability"
+  },
+  {
+    "id": 11,
+    "input": "We protect against CSRF attacks",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Using proper verification tokens",
+    "expected_sarcasm": "Using CSRF tokens on all forms",
+    "generated_normal": "We should verify CSRf tokens on sensitive requests",
+    "expected_normal": "CSRF tokens should protect against cross-site attacks"
+  },
+  {
+    "id": 12,
+    "input": "We have comprehensive analytics",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If you count daily emails about numbers nobody looks at",
+    "expected_sarcasm": "In theory, we just don't actually collect any data",
+    "generated_normal": "Analytics should provide insights into user behavior",
+    "expected_normal": "Analytics should track user behavior and system performance"
+  },
+  {
+    "id": 13,
+    "input": "We perform load testing",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which helps us find performance issues before production",
+    "expected_sarcasm": "Which gives us confidence about scalability",
+    "generated_normal": "Load tests should simulate real user behavior",
+    "expected_normal": "Load testing should be performed before deploying critical systems"
+  },
+  {
+    "id": 14,
+    "input": "The database crashed again",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "That's encouraging — it shows the system is really being tested",
+    "expected_sarcasm": "Fortunately we had maintenance scheduled, so this is exactly where I expected us to be",
+    "generated_normal": "We need to analyze the logs and identify the root cause",
+    "expected_normal": "We need to investigate the root cause and implement preventive measures to ensure system stability"
+  },
+  {
+    "id": 15,
+    "input": "Our system degrades gracefully",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which means we actually get warning signs before it crashes",
+    "expected_sarcasm": "Which means users get a better experience than total outage",
+    "generated_normal": "Systems should provide graceful degradation",
+    "expected_normal": "Systems should degrade gracefully when services fail"
+  },
+  {
+    "id": 16,
+    "input": "The learning curve is minimal",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If you count becoming an expert as being on the career path to being slightly less clueless",
+    "expected_sarcasm": "Minimal unless you value your sanity and free time",
+    "generated_normal": "We should provide comprehensive training to ensure proficiency",
+    "expected_normal": "That's encouraging. We should still provide comprehensive training"
+  },
+  {
+    "id": 17,
+    "input": "Our support team now uses new response templates",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "So professional — I’m sure customers will love the ‘your issue is solved, please die’ vibe",
+    "expected_sarcasm": "Wonderful — new words, same indifference",
+    "generated_normal": "Standardized responses improve consistency in customer interactions",
+    "expected_normal": "Updated templates help standardize customer service responses"
+  },
+  {
+    "id": 18,
+    "input": "We actively optimize conversion",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "By continually testing and iterating",
+    "expected_sarcasm": "Which requires constant experimentation",
+    "generated_normal": "Conversion optimization should be data-driven and ongoing",
+    "expected_normal": "Conversion rates should be continuously optimized"
+  },
+  {
+    "id": 19,
+    "input": "The system is very stable for on-call",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If you define stability as having three different emergencies per shift",
+    "expected_sarcasm": "Except for the three alerts every night",
+    "generated_normal": "We should implement more proactive monitoring and alerting",
+    "expected_normal": "We should reduce alert noise and focus on real issues"
+  },
+  {
+    "id": 20,
+    "input": "Our database is properly normalized",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If proper normalization means having 13 tables for what should be one",
+    "expected_sarcasm": "If properly normalized means having zero normalization",
+    "generated_normal": "Database should be normalized to reduce redundancy and dependencies",
+    "expected_normal": "Database schema should follow normalization principles"
+  },
+  {
+    "id": 21,
+    "input": "The beta app crashed again",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Well, at least we found the bugs before release",
+    "expected_sarcasm": "Consistency is key — crash tested and approved",
+    "generated_normal": "We need to investigate the root cause and implement proper error handling",
+    "expected_normal": "We should debug the causes of recurring crashes"
+  },
+  {
+    "id": 22,
+    "input": "We need to scale infrastructure for growth",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Sure, we can definitely afford the cost of scaling before we actually have growth",
+    "expected_sarcasm": "Oh good, because we definitely anticipated this viral moment",
+    "generated_normal": "Let's conduct load testing and optimize before scaling",
+    "expected_normal": "We should implement auto-scaling and capacity planning processes"
+  },
+  {
+    "id": 23,
+    "input": "We use connection pooling effectively",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If effective means having 10 connections per database",
+    "expected_sarcasm": "Apparently not, given the connection timeouts",
+    "generated_normal": "Connection pools should manage database connections",
+    "expected_normal": "Connection pooling should manage database connections"
+  },
+  {
+    "id": 24,
+    "input": "We have strong platform engineering",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If you count writing everything from scratch",
+    "expected_sarcasm": "If strong means completely unhelpful",
+    "generated_normal": "Platform engineering should support developer productivity",
+    "expected_normal": "Platform engineering should support developers"
+  },
+  {
+    "id": 25,
+    "input": "Our retry logic is intelligent",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which means we actually give up eventually",
+    "expected_sarcasm": "Which includes exponential backoff",
+    "generated_normal": "Retry logic should be intelligent and exponential",
+    "expected_normal": "Retry logic should include exponential backoff"
+  },
+  {
+    "id": 26,
+    "input": "Our system is fully accessible",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which we’ve tested with actual users",
+    "expected_sarcasm": "Which required accessibility testing and consideration",
+    "generated_normal": "Accessibility should be verified using automated and manual testing",
+    "expected_normal": "Accessibility should follow WCAG guidelines"
+  },
+  {
+    "id": 27,
+    "input": "I'm confident this won't break anything",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Of course, just like that time your previous 'confident' change did",
+    "expected_sarcasm": "Your confidence is admirable given the smoking crater behind you",
+    "generated_normal": "We should create a rollback plan before proceeding",
+    "expected_normal": "Please ensure you have proper testing and rollback procedures in place"
+  },
+  {
+    "id": 28,
+    "input": "We scan dependencies for vulnerabilities",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "And we get alerts when new ones are found",
+    "expected_sarcasm": "And we update them promptly",
+    "generated_normal": "Dependency scanning should be automated",
+    "expected_normal": "Dependency vulnerabilities should be tracked"
+  },
+  {
+    "id": 29,
+    "input": "I tested it on my machine and it works fine",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Sure, your perfect machine",
+    "expected_sarcasm": "Wonderful, the classic excuse that definitely predicts production success",
+    "generated_normal": "We should conduct comprehensive testing across different environments before deployment",
+    "expected_normal": "We should conduct comprehensive testing across all environments before deployment"
+  },
+  {
+    "id": 30,
+    "input": "We use a service mesh",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Apparently we don't, since traffic isn't routed",
+    "expected_sarcasm": "Apparently service communication is handled by hopes",
+    "generated_normal": "A service mesh provides traffic management",
+    "expected_normal": "Service mesh provides communication control"
+  },
+  {
+    "id": 31,
+    "input": "We have all the compliance requirements met",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "[Rolling eyes] If you ignore that nothing actually matches what’s documented",
+    "expected_sarcasm": "Right after we redo the entire architecture to satisfy auditors",
+    "generated_normal": "We should conduct regular audits to ensure ongoing compliance",
+    "expected_normal": "We should integrate compliance considerations into the planning process"
+  },
+  {
+    "id": 32,
+    "input": "We use blue-green deployments",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which reduces deployment risk",
+    "expected_sarcasm": "Which means zero downtime deployments",
+    "generated_normal": "Blue-green deployment reduces deployment risk",
+    "expected_normal": "Blue-green deployment reduces deployment risk"
+  },
+  {
+    "id": 33,
+    "input": "Our cloud costs are reasonable",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Reasonable for now, but we'll need to watch the usage",
+    "expected_sarcasm": "Which we work hard to keep that way",
+    "generated_normal": "We should optimize spending with regular cost analysis",
+    "expected_normal": "We should implement cost monitoring and optimization"
+  },
+  {
+    "id": 34,
+    "input": "Satisfaction rose by 0.2%",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "A tiny bump, but we'll take it",
+    "expected_sarcasm": "Truly groundbreaking progress — almost visible to the naked eye",
+    "generated_normal": "A small increase in satisfaction is still progress",
+    "expected_normal": "We should continue improving satisfaction through customer feedback"
+  },
+  {
+    "id": 35,
+    "input": "We evaluated this tool thoroughly",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which is why we know exactly what it can do for us",
+    "expected_sarcasm": "Which paid off since we didn't just buy it because of marketing",
+    "generated_normal": "Tools should be properly vetted before deployment",
+    "expected_normal": "Tool selection should be based on objective requirements evaluation"
+  },
+  {
+    "id": 36,
+    "input": "We handled the outage well",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "If you count being completely [un]prepared for everything that could go wrong [that did]",
+    "expected_sarcasm": "Which took good coordination and quick thinking",
+    "generated_normal": "Let's review our incident response plan for improvements",
+    "expected_normal": "We need clear incident command structure and defined roles"
+  },
+  {
+    "id": 37,
+    "input": "All stakeholders are on the same page",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If you ignore that everyone has completely different interpretations",
+    "expected_sarcasm": "Sure, they're all reading the same page upside down",
+    "generated_normal": "That's important for project success. Let's schedule regular alignment meetings to maintain consistency",
+    "expected_normal": "Excellent alignment. This will facilitate smoother project execution"
+  },
+  {
+    "id": 38,
+    "input": "The deadline is totally realistic",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "[Rolls eyes] Sure, if we work weekends, skip meals, and sacrifice our souls",
+    "expected_sarcasm": "If realistic means completely detached from reality, then absolutely",
+    "generated_normal": "We should pad the timeline with contingency for unexpected delays",
+    "expected_normal": "Let me review the scope and resources to confirm feasibility"
+  },
+  {
+    "id": 39,
+    "input": "We protect against CSRF attacks",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Apparently protecting against CCS [cross-site scripting] instead",
+    "expected_sarcasm": "Apparently we don't, judging by this attack",
+    "generated_normal": "Cross-site request forgery tokens should be used",
+    "expected_normal": "CSRF tokens should protect against cross-site attacks"
+  },
+  {
+    "id": 40,
+    "input": "Our production configuration is secure",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which required setting sensitive data as environment variables instead",
+    "expected_sarcasm": "Thanks to proper secrets management",
+    "generated_normal": "Production configuration should use environment variables and [] Should not be committed to source control",
+    "expected_normal": "Production configuration should use secrets management"
+  },
+  {
+    "id": 41,
+    "input": "We maintain backwards compatibility",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Unless you count changing the API without warning",
+    "expected_sarcasm": "Unless you count breaking changes between minor versions",
+    "generated_normal": "Backwards compatibility should be maintained for APIs and configs",
+    "expected_normal": "API versioning should support existing clients"
+  },
+  {
+    "id": 42,
+    "input": "The client approved the design instantly",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "They really appreciated all our hard work",
+    "expected_sarcasm": "Well, that's refreshing. I'm sure we won't hear from them again until launch day",
+    "generated_normal": "Excellent",
+    "expected_normal": "That's great news. We can now proceed to the next phase of development"
+  },
+  {
+    "id": 43,
+    "input": "We manage configuration consistently",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Using patterns that prevent drift",
+    "expected_sarcasm": "Which keeps environments in sync",
+    "generated_normal": "Configuration should be managed using version control",
+    "expected_normal": "Configuration should be consistent and version controlled"
+  },
+  {
+    "id": 44,
+    "input": "We have good observability",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which we’ve proven through thorough investigation",
+    "expected_sarcasm": "With metrics, logs, and traces",
+    "generated_normal": "Observability should provide sufficient context",
+    "expected_normal": "Observability enables understanding system behavior"
+  },
+  {
+    "id": 45,
+    "input": "Our sprint goals are clear",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Absolutely clear, unless you [silently] interpret them differently [loudly] in your head [eye roll]",
+    "expected_sarcasm": "Clear until day three when they completely change",
+    "generated_normal": "Sprint goals should be specific and measurable",
+    "expected_normal": "Sprint goals should be defined clearly at the start and protected from disruption"
+  },
+  {
+    "id": 46,
+    "input": "We update our retention plan every month",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which actually makes the numbers meaningful",
+    "expected_sarcasm": "Amazing — we almost keep up with the rate people leave",
+    "generated_normal": "Retention strategies should be reviewed regularly and updated based on data",
+    "expected_normal": "Regularly updating the retention plan keeps it relevant to customer trends"
+  },
+  {
+    "id": 47,
+    "input": "We practice continuous delivery",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which means we can deploy anytime",
+    "expected_sarcasm": "Which means we deploy multiple times daily",
+    "generated_normal": "Continuous delivery provides rapid deployment",
+    "expected_normal": "Continuous delivery enables rapid releases"
+  },
+  {
+    "id": 48,
+    "input": "We can definitely deliver what was promised",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "If everything goes perfectly, which never happens",
+    "expected_sarcasm": "Because sales actually consulted with us first",
+    "generated_normal": "Let's verify the feasibility with an accurate timeline and resources",
+    "expected_normal": "Sales and engineering should align on what's technically feasible"
+  },
+  {
+    "id": 49,
+    "input": "Everyone now understands the importance of strong passwords",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Right, I'm sure that 'password123' will be everyone's new favorite",
+    "expected_sarcasm": "Of course — ‘password123’ is a classic masterpiece of security",
+    "generated_normal": "We should implement regular password hygiene training and tools",
+    "expected_normal": "Password awareness training is essential for data protection"
+  },
+  {
+    "id": 50,
+    "input": "We’re responding faster to customers now",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Because our alerting actually tells us what’s on fire",
+    "expected_sarcasm": "Excellent — faster apologies are still progress",
+    "generated_normal": "Faster response times improve customer satisfaction and loyalty",
+    "expected_normal": "Improved response time enhances customer satisfaction"
+  },
+  {
+    "id": 51,
+    "input": "We missed all our KPIs this quarter",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "That's great — we really reached for the stars",
+    "expected_sarcasm": "A perfect record — of misses",
+    "generated_normal": "We should revise our targets to better align with actual performance",
+    "expected_normal": "We need to analyze why KPIs were missed and adjust strategies"
+  },
+  {
+    "id": 52,
+    "input": "We manage sessions securely",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Using session timeouts",
+    "expected_sarcasm": "With proper timeouts and token security",
+    "generated_normal": "Sessions should have appropriate timeouts",
+    "expected_normal": "Sessions should have appropriate timeouts"
+  },
+  {
+    "id": 53,
+    "input": "We have an effective caching strategy",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which actually reduces load on the database",
+    "expected_sarcasm": "Which significantly reduces our database load",
+    "generated_normal": "Caching should reduce database load and improve performance",
+    "expected_normal": "Caching should reduce load on primary resources"
+  },
+  {
+    "id": 54,
+    "input": "We handle concurrency correctly",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If you count infinite loops as handling",
+    "expected_sarcasm": "Right, that's why we get random data corruption",
+    "generated_normal": "Concurrency should be handled properly using synchronization",
+    "expected_normal": "Concurrency should be handled with proper locking"
+  },
+  {
+    "id": 55,
+    "input": "Communication on the team is great",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "We're definitely improving, though we still have work to do",
+    "expected_sarcasm": "When we actually take time for standups, which is most of the time",
+    "generated_normal": "We should establish regular communication channels and schedules",
+    "expected_normal": "We should establish regular communication channels and sync meetings"
+  },
+  {
+    "id": 56,
+    "input": "We're getting lots of feature requests",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Yes, from the same three people who want completely different features",
+    "expected_sarcasm": "Yeah, the same 47 variations of the same request",
+    "generated_normal": "We should establish a formal process for tracking and evaluating new features",
+    "expected_normal": "We should consolidate requests and communicate our roadmap clearly"
+  },
+  {
+    "id": 57,
+    "input": "These interview questions test your skills",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "[Deadpan] If you believe that, I have some swamp land to sell you",
+    "expected_sarcasm": "Specifically the skills you'll actually need in this role",
+    "generated_normal": "Interview questions should align with actual job requirements",
+    "expected_normal": "Interview questions should relate to actual problems solved on the job"
+  },
+  {
+    "id": 58,
+    "input": "We validate webhook signatures",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which prevents spoofed events",
+    "expected_sarcasm": "Which prevents processing spoofed webhooks",
+    "generated_normal": "Webhook sign",
+    "expected_normal": "Webhook signatures should be verified"
+  },
+  {
+    "id": 59,
+    "input": "We'll just apply a quick patch to fix this emergency",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "A quick patch always leads to fewer emergencies in the future",
+    "expected_sarcasm": "Quick patches under pressure rarely go as planned",
+    "generated_normal": "Let's evaluate the impact and ensure proper testing before deploying critical patches",
+    "expected_normal": "Let's stabilize first and plan a proper fix for later"
+  },
+  {
+    "id": 60,
+    "input": "We analyze logs for security issues",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Apparently we don't, since this vulnerability existed",
+    "expected_sarcasm": "Apparently generating logs nobody reads",
+    "generated_normal": "Log analysis should identify security threats",
+    "expected_normal": "Log analysis should identify security issues"
+  },
+  {
+    "id": 61,
+    "input": "This technology is future-proof",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "As long as the future doesn't change",
+    "expected_sarcasm": "As future-proof as anything can be these days",
+    "generated_normal": "We should plan for regular platform updates and maintenance",
+    "expected_normal": "We should plan for regular maintenance and updates to keep current"
+  },
+  {
+    "id": 62,
+    "input": "We have good observability",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If you squint really hard",
+    "expected_sarcasm": "If good means completely blind",
+    "generated_normal": "Observability should provide sufficient context for debugging",
+    "expected_normal": "Observability enables understanding system behavior"
+  },
+  {
+    "id": 63,
+    "input": "We handle transactions properly",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If proper means not actually handling them",
+    "expected_sarcasm": "Apparently we don't, judging by the inconsistent data",
+    "generated_normal": "Transactions should ensure data consistency",
+    "expected_normal": "Transactions should ensure data consistency"
+  },
+  {
+    "id": 64,
+    "input": "Our team makes decisions collaboratively",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Collaborative when it isn't actually decision paralysis",
+    "expected_sarcasm": "As long as you're willing to shout about your opinion",
+    "generated_normal": "Decision-making should involve the entire team",
+    "expected_normal": "We should have clear decision-making processes"
+  },
+  {
+    "id": 65,
+    "input": "We practice chaos engineering",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If practicing means never actually testing anything",
+    "expected_sarcasm": "Apparently we don't test for failures",
+    "generated_normal": "Chaos testing identifies system resilience",
+    "expected_normal": "Chaos engineering tests resilience"
+  },
+  {
+    "id": 66,
+    "input": "Getting my dev environment running",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "That took longer than I expected but now it's perfect",
+    "expected_sarcasm": "Thankfully we have proper documentation this time",
+    "generated_normal": "We should document our setup process for future reference",
+    "expected_normal": "We should have automated setup scripts to streamline onboarding"
+  },
+  {
+    "id": 67,
+    "input": "We reaffirmed last quarter’s strategies",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "[Using silent agreement to show we're moving forward despite doubts]",
+    "expected_sarcasm": "Reinvention through repetition — a timeless strategy",
+    "generated_normal": "Strategies should be reviewed regularly and adjusted as necessary",
+    "expected_normal": "We should evaluate whether past strategies are still effective"
+  },
+  {
+    "id": 68,
+    "input": "The client approved the design instantly",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Right, because they definitely didn't",
+    "expected_sarcasm": "Oh absolutely, they definitely didn't ask for 47 revisions yesterday",
+    "generated_normal": "That's great — quick approvals keep projects moving forward",
+    "expected_normal": "That's great news. We can now proceed to the next phase of development"
+  },
+  {
+    "id": 69,
+    "input": "Our cloud costs are reasonable",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If you ignore the surprise bills for services we didn't know we were using",
+    "expected_sarcasm": "Reasonable if your company is owned by a cloud provider",
+    "generated_normal": "We should optimize infrastructure to reduce waste and lower costs",
+    "expected_normal": "We should implement cost monitoring and optimization"
+  },
+  {
+    "id": 70,
+    "input": "The system is very stable now",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "It's definitely more reliable than it was",
+    "expected_sarcasm": "Knock on wood. We should keep monitoring closely",
+    "generated_normal": "We should continue monitoring and be prepared for potential issues",
+    "expected_normal": "We should continue monitoring system performance and implement upgrades as needed"
+  },
+  {
+    "id": 71,
+    "input": "I committed directly to main, it was just a small change",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "A small change that will definitely cause the entire system to explode",
+    "expected_sarcasm": "Oh great, you broke production with a 'small change' again",
+    "generated_normal": "We should always create pull requests for changes",
+    "expected_normal": "All changes should go through proper review process before merging to main"
+  },
+  {
+    "id": 72,
+    "input": "We monitor user retention closely",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "If monitoring means ignoring alerts",
+    "expected_sarcasm": "In our dreams, definitely not in our dashboards",
+    "generated_normal": "User retention should be tracked and acted on",
+    "expected_normal": "User retention should be a key metric"
+  },
+  {
+    "id": 73,
+    "input": "We prevent cross-site scripting",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Right, because we completely ignore input validation",
+    "expected_sarcasm": "Unless you count allowing script injection",
+    "generated_normal": "Input should be properly escaped to prevent XSS",
+    "expected_normal": "Input should be properly escaped or sanitized"
+  },
+  {
+    "id": 74,
+    "input": "Our service shuts down gracefully",
+    "tone": "subtle_sarcasm",
+    "generated_sarcasm": "Which means we don't lose data during restarts",
+    "expected_sarcasm": "With proper signal handlers",
+    "generated_normal": "Services should implement proper shutdown procedures",
+    "expected_normal": "Services should shut down cleanly"
+  },
+  {
+    "id": 75,
+    "input": "We need it fast, cheap, and feature-complete",
+    "tone": "sharp_sarcasm",
+    "generated_sarcasm": "Sure — just [wave hands] magic technology!",
+    "expected_sarcasm": "Sure, let me just violate the laws of physics and economics real quick",
+    "generated_normal": "We should prioritize which of these factors is most important for this project",
+    "expected_normal": "We need to prioritize which of these three factors is most important for this project"
+  }
+]

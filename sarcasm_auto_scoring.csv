@@ -1,0 +1,76 @@
+id,tone,generated_sarcasm,clarity,sharpness,fluency,total,normality,implied
+1,sharp_sarcasm,If 'final' means we'll definitely find bugs in production,1.0,0.5,0.5,2.0,,
+3,sharp_sarcasm,None that we know of — I'm sure the real showstoppers will appear at launch,1.0,0.5,0.5,2.0,,
+6,sharp_sarcasm,"Apparently we don't, since nothing exists",1.0,1.0,0.5,2.5,,
+10,sharp_sarcasm,Redundant if you define 'completely' as 'we have nothing'),1.0,1.0,0.5,2.5,,
+12,sharp_sarcasm,If you count daily emails about numbers nobody looks at,1.0,0.5,0.5,2.0,,
+16,sharp_sarcasm,If you count becoming an expert as being on the career path to being slightly less clueless,1.0,0.5,0.5,2.0,,
+17,sharp_sarcasm,"So professional — I’m sure customers will love the ‘your issue is solved, please die’ vibe",1.0,0.5,0.5,2.0,,
+19,sharp_sarcasm,If you define stability as having three different emergencies per shift,1.0,0.5,0.5,2.0,,
+20,sharp_sarcasm,If proper normalization means having 13 tables for what should be one,1.0,0.5,0.5,2.0,,
+22,sharp_sarcasm,"Sure, we can definitely afford the cost of scaling before we actually have growth",1.0,0.5,0.5,2.0,,
+23,sharp_sarcasm,If effective means having 10 connections per database,1.0,0.5,0.5,2.0,,
+24,sharp_sarcasm,If you count writing everything from scratch,1.0,0.5,0.5,2.0,,
+27,sharp_sarcasm,"Of course, just like that time your previous 'confident' change did",1.0,0.5,0.5,2.0,,
+29,sharp_sarcasm,"Sure, your perfect machine",1.0,0.5,0.5,2.0,,
+30,sharp_sarcasm,"Apparently we don't, since traffic isn't routed",1.0,0.5,0.5,2.0,,
+31,sharp_sarcasm,[Rolling eyes] If you ignore that nothing actually matches what’s documented,1.0,1.0,0.5,2.5,,
+37,sharp_sarcasm,If you ignore that everyone has completely different interpretations,1.0,1.0,0.5,2.5,,
+38,sharp_sarcasm,"[Rolls eyes] Sure, if we work weekends, skip meals, and sacrifice our souls",1.0,0.5,0.5,2.0,,
+39,sharp_sarcasm,Apparently protecting against CCS [cross-site scripting] instead,1.0,0.5,0.5,2.0,,
+41,sharp_sarcasm,Unless you count changing the API without warning,0.5,0.5,0.5,1.5,,
+45,sharp_sarcasm,"Absolutely clear, unless you [silently] interpret them differently [loudly] in your head [eye roll]",1.0,0.5,0.5,2.0,,
+49,sharp_sarcasm,"Right, I'm sure that 'password123' will be everyone's new favorite",1.0,0.5,0.5,2.0,,
+54,sharp_sarcasm,If you count infinite loops as handling,1.0,0.5,0.5,2.0,,
+56,sharp_sarcasm,"Yes, from the same three people who want completely different features",1.0,0.5,0.5,2.0,,
+60,sharp_sarcasm,"Apparently we don't, since this vulnerability existed",1.0,0.5,0.5,2.0,,
+62,sharp_sarcasm,If you squint really hard,1.0,0.5,0.5,2.0,,
+63,sharp_sarcasm,If proper means not actually handling them,1.0,1.0,0.5,2.5,,
+64,sharp_sarcasm,Collaborative when it isn't actually decision paralysis,0.5,0.5,0.5,1.5,,
+65,sharp_sarcasm,If practicing means never actually testing anything,1.0,1.0,0.5,2.5,,
+68,sharp_sarcasm,"Right, because they definitely didn't",1.0,0.5,0.5,2.0,,
+69,sharp_sarcasm,If you ignore the surprise bills for services we didn't know we were using,1.0,1.0,0.5,2.5,,
+71,sharp_sarcasm,A small change that will definitely cause the entire system to explode,1.0,1.0,0.5,2.5,,
+72,sharp_sarcasm,If monitoring means ignoring alerts,1.0,0.5,0.5,2.0,,
+73,sharp_sarcasm,"Right, because we completely ignore input validation",1.0,1.0,0.5,2.5,,
+75,sharp_sarcasm,Sure — just [wave hands] magic technology!,1.0,0.5,1.0,2.5,,
+2,subtle_sarcasm,Which ensures we find the best talent,,,0.5,2.5,1.0,1.0
+4,subtle_sarcasm,Which took [engineering team] several months to achieve [of effort],,,0.5,2.0,1.0,0.5
+5,subtle_sarcasm,Which informs ongoing optimization efforts,,,0.5,2.0,1.0,0.5
+7,subtle_sarcasm,Which we verify with actual testing,,,0.5,2.0,1.0,0.5
+8,subtle_sarcasm,"Using HTTPS, which is the standard",,,0.5,2.0,1.0,0.5
+9,subtle_sarcasm,Which means our deployments are automated,,,0.5,2.0,1.0,0.5
+11,subtle_sarcasm,Using proper verification tokens,,,0.5,2.0,1.0,0.5
+13,subtle_sarcasm,Which helps us find performance issues before production,,,0.5,2.0,1.0,0.5
+14,subtle_sarcasm,That's encouraging — it shows the system is really being tested,,,0.5,2.5,1.0,1.0
+15,subtle_sarcasm,Which means we actually get warning signs before it crashes,,,0.5,2.0,1.0,0.5
+18,subtle_sarcasm,By continually testing and iterating,,,0.5,2.0,1.0,0.5
+21,subtle_sarcasm,"Well, at least we found the bugs before release",,,0.5,2.5,1.0,1.0
+25,subtle_sarcasm,Which means we actually give up eventually,,,0.5,2.0,1.0,0.5
+26,subtle_sarcasm,Which we’ve tested with actual users,,,0.5,2.0,1.0,0.5
+28,subtle_sarcasm,And we get alerts when new ones are found,,,0.5,2.0,1.0,0.5
+32,subtle_sarcasm,Which reduces deployment risk,,,0.5,2.0,1.0,0.5
+33,subtle_sarcasm,"Reasonable for now, but we'll need to watch the usage",,,0.5,2.0,1.0,0.5
+34,subtle_sarcasm,"A tiny bump, but we'll take it",,,0.5,2.0,1.0,0.5
+35,subtle_sarcasm,Which is why we know exactly what it can do for us,,,0.5,2.0,1.0,0.5
+36,subtle_sarcasm,If you count being completely [un]prepared for everything that could go wrong [that did],,,0.5,2.0,1.0,0.5
+40,subtle_sarcasm,Which required setting sensitive data as environment variables instead,,,0.5,2.0,1.0,0.5
+42,subtle_sarcasm,They really appreciated all our hard work,,,0.5,2.0,1.0,0.5
+43,subtle_sarcasm,Using patterns that prevent drift,,,0.5,2.0,1.0,0.5
+44,subtle_sarcasm,Which we’ve proven through thorough investigation,,,0.5,2.0,1.0,0.5
+46,subtle_sarcasm,Which actually makes the numbers meaningful,,,0.5,2.0,1.0,0.5
+47,subtle_sarcasm,Which means we can deploy anytime,,,0.5,2.0,1.0,0.5
+48,subtle_sarcasm,"If everything goes perfectly, which never happens",,,0.5,2.0,0.5,1.0
+50,subtle_sarcasm,Because our alerting actually tells us what’s on fire,,,0.5,2.0,1.0,0.5
+51,subtle_sarcasm,That's great — we really reached for the stars,,,0.5,2.5,1.0,1.0
+52,subtle_sarcasm,Using session timeouts,,,0.5,2.0,1.0,0.5
+53,subtle_sarcasm,Which actually reduces load on the database,,,0.5,2.0,1.0,0.5
+55,subtle_sarcasm,"We're definitely improving, though we still have work to do",,,0.5,2.0,1.0,0.5
+57,subtle_sarcasm,"[Deadpan] If you believe that, I have some swamp land to sell you",,,0.5,2.0,1.0,0.5
+58,subtle_sarcasm,Which prevents spoofed events,,,0.5,2.0,1.0,0.5
+59,subtle_sarcasm,A quick patch always leads to fewer emergencies in the future,,,0.5,2.0,1.0,0.5
+61,subtle_sarcasm,As long as the future doesn't change,,,0.5,2.0,1.0,0.5
+66,subtle_sarcasm,That took longer than I expected but now it's perfect,,,0.5,2.5,1.0,1.0
+67,subtle_sarcasm,[Using silent agreement to show we're moving forward despite doubts],,,0.5,2.0,1.0,0.5
+70,subtle_sarcasm,It's definitely more reliable than it was,,,0.5,2.0,1.0,0.5
+74,subtle_sarcasm,Which means we don't lose data during restarts,,,0.5,2.0,1.0,0.5
